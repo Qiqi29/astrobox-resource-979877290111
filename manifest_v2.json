@@ -28,24 +28,48 @@
   ],
   "downloads": {
     "xmb10": {
-      "version": "2.0.2",
-      "file_name": "downloads/图文模块Pro_米环10_2.0.2.bin",
-      "versionCode": 131074
+      "version": "2.0.3",
+      "file_name": "downloads/图文模块Pro_米环10_2.0.3.bin",
+      "versionCode": 131075,
+      "updatelogs": [
+        {
+          "version": "2.0.3",
+          "content": "顶部底部模块新增组件“最近闹钟”"
+        }
+      ]
     },
     "xmb10nfc": {
-      "version": "2.0.2",
-      "file_name": "downloads/图文模块Pro_米环10_2.0.2.bin",
-      "versionCode": 131074
+      "version": "2.0.3",
+      "file_name": "downloads/图文模块Pro_米环10_2.0.3.bin",
+      "versionCode": 131075,
+      "updatelogs": [
+        {
+          "version": "2.0.3",
+          "content": "顶部底部模块新增组件“最近闹钟”"
+        }
+      ]
     },
     "xmb11": {
-      "version": "2.0.2",
-      "file_name": "downloads/图文模块Pro_米环11_2.0.2.bin",
-      "versionCode": 131074
+      "version": "2.0.3",
+      "file_name": "downloads/图文模块Pro_米环11_2.0.3.bin",
+      "versionCode": 131075,
+      "updatelogs": [
+        {
+          "version": "2.0.3",
+          "content": "顶部底部模块新增组件“最近闹钟”"
+        }
+      ]
     },
     "xmb11nfc": {
-      "version": "2.0.2",
-      "file_name": "downloads/图文模块Pro_米环11_2.0.2.bin",
-      "versionCode": 131074
+      "version": "2.0.3",
+      "file_name": "downloads/图文模块Pro_米环11_2.0.3.bin",
+      "versionCode": 131075,
+      "updatelogs": [
+        {
+          "version": "2.0.3",
+          "content": "顶部底部模块新增组件“最近闹钟”"
+        }
+      ]
     }
   },
   "ext": {
